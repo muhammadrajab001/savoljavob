@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Хизматрасониҳо — Хадамоти танзим дар соҳаи нақлиёт</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="services-section">
+    <div class="section-heading">
+      <span class="eyebrow">ХИЗМАТРАСОНИҲО</span>
+    </div>
+
+    <div class="services-layout">
+      <section class="info-panel" aria-labelledby="info-title">
+        <div class="pattern" aria-hidden="true"></div>
+        <div class="info-content">
+          <span class="panel-label">РОҲНАМО</span>
+          <h2 id="info-title">Маълумоти муфид</h2>
+          <p class="panel-intro">Маводҳои асосӣ барои шиносоӣ бо қоидаҳои фаъолият дар соҳаи нақлиёт.</p>
+
+          <div class="info-links">
+            <article class="info-item">
+              <span class="info-icon">§</span>
+              <h3>Қонунгузорӣ ва санадҳои меъёрӣ</h3>
+              <p>Қонунҳо, қарорҳо ва дигар санадҳои меъёрӣ дар соҳаи нақлиёт.</p>
+            </article>
+            <article class="info-item">
+              <span class="info-icon">▤</span>
+              <h3>Талабот ба интиқолдиҳандагон</h3>
+              <p>Талаботи асосӣ ба ширкатҳо ва шахсони воқеӣ, ки ҳамлу нақл анҷом медиҳанд.</p>
+            </article>
+            <article class="info-item">
+              <span class="info-icon">→</span>
+              <h3>Тартиби гирифтани иҷозатнома</h3>
+              <p>Марҳилаҳои муроҷиат ва ҳуҷҷатҳои зарурӣ.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="service-grid" aria-label="Хизматрасониҳои электронӣ">
+        <article class="service-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M7 3.8h7l4 4V20H7a2 2 0 0 1-2-2V5.8a2 2 0 0 1 2-2Z"/><path d="M14 4v4h4M9 14l2 2 4-4"/></svg>
+          </div>
+          <h2>Иҷозатнома</h2>
+          <p>Гирифтан, тамдид ва аз нав бақайдгирӣ.</p>
+          <button class="details-btn" data-service="licenses">Пешниҳод <span>→</span></button>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="19" r="2"/><circle cx="18" cy="19" r="2"/></svg>
+          </div>
+          <h2>Иҷозатномаҳои боркашонӣ</h2>
+          <p>Дохилӣ ва байналмилалӣ.</p>
+          <button class="details-btn" data-service="permits">Пешниҳод <span>→</span></button>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><path d="m3 6 1.5 1.5L6.5 5M3 12l1.5 1.5 2-2.5M3 18l1.5 1.5 2-2.5"/></svg>
+          </div>
+          <h2>Феҳристи боркашонон</h2>
+          <p>Бақайдгирӣ ва ворид шудан ба феҳрист.</p>
+          <button class="details-btn" data-service="register">Пешниҳод <span>→</span></button>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 5.5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-5 3v-5a2 2 0 0 1-3-2v-6a2 2 0 0 1 2-2Z"/></svg>
+          </div>
+          <h2>Муроҷиатҳои шаҳрвандон</h2>
+          <p>Шикоят, савол ё пешниҳод.</p>
+          <button class="details-btn" data-service="appeals">Пешниҳод <span>→</span></button>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <div class="modal" id="serviceModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <section class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" aria-label="Пӯшидан" data-close>×</button>
+      <span class="modal-eyebrow">МАЪЛУМОТ ОИД БА ХИЗМАТРАСОНӢ</span>
+      <h2 id="modalTitle"></h2>
+      <p class="modal-description" id="modalDescription"></p>
+      <h3>Маълумоти зарурӣ</h3>
+      <ul id="modalList"></ul>
+      <p class="notice">Эзоҳ: рӯйхати ҳуҷҷатҳо, муҳлат ва шартҳои расмӣ бояд бо санадҳои амалкунандаи соҳаи нақлиёти Ҷумҳурии Тоҷикистон мувофиқа карда шаванд.</p>
+      <button class="modal-action" type="button" data-close>Фаҳмо</button>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
